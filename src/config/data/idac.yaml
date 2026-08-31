@@ -1,8 +1,8 @@
 dataset:
   _target_: dataset.LabeledGraphDataset
   root: data
-  raw_filename: idac_grouped.csv
-  processed_filename: processed_idac_grouped.pt
+  raw_filename: idac_final.csv
+  processed_filename: processed_idac_final.pt
   append_temperature_vector: true
   separate_global_features: true
   node_features:
@@ -56,6 +56,15 @@ dataset:
 
 datamodule:
   _target_: datamodule.GNNDataModule
-  batch_size: 32
+  batch_size: 128
   data_split: 0.8
   seed: 42
+
+# Holdout fractions of the whole dataset; sum should be <= (1 - data_split).
+holdout:
+  combo: 0.05
+  interp: 0.05
+  cation: 0.05
+  anion: 0.05
+  interp_val_fraction: 0.25
+  popular_quantile: 0.8

@@ -22,7 +22,7 @@ encoder_layer:
   cross_layers: 2
 pooling_layer:
   _target_: model.pooling.IDACTransformerPooling
-  num_mols: 3
+  num_mols: ${num_mols}
   pooling_layer:
     _target_: torch_geometric.nn.aggr.MLPAggregation
     _partial_: true
@@ -33,7 +33,7 @@ pooling_layer:
 projector_layer:
   _target_: model.idac_layers.IDACTransformerProjector
   _partial_: true
-  num_mols: 3
+  num_mols: ${num_mols}
   d_model: 64
   nhead: 2
   num_transformer_layers: 2

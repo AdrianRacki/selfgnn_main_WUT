@@ -76,15 +76,55 @@ e_map: dict[str, list[Any]] = {
 }
 
 
-def add_graph_mol_mapping(graph: Data) -> Data:
+def _canonical_fragments(smiles: str | None) -> set[str]:
+    fragments = set()
+    if not smiles:
+        return fragments
+    for smi in smiles.split("."):
+        mol = Chem.MolFromSmiles(smi)
+        if mol is not None:
+            fragments.add(Chem.MolToSmiles(mol))
+    return fragments
+
+
+def add_graph_mol_mapping(
+    graph: Data,
+    cation_smiles: str | None = None,
+    anion_smiles: str | None = None,
+    solute_smiles: str | None = None,
+) -> Data:
+    """Assign each atom a molecule index.
+
+    When component SMILES are provided, fragments are grouped by component
+    (cation=0, anion=1, solute=2) so multi-fragment components (e.g. dications or
+    divalent anions) still map to a single molecule index. This keeps the number of
+    groups fixed (2 for ionic liquids, 3 for idac) regardless of fragment count.
+    Otherwise each fragment gets its own index by position.
+    """
     smiles = graph.smiles
     mol_smiles_list = smiles.split(".")
+    component_fragments = [
+        _canonical_fragments(cation_smiles),
+        _canonical_fragments(anion_smiles),
+        _canonical_fragments(solute_smiles),
+    ]
+    use_components = sum(bool(frags) for frags in component_fragments) >= 2
+
     mapping = []
     for mol_idx, smi in enumerate(mol_smiles_list):
         mol = Chem.MolFromSmiles(smi)
         if mol is None:
             mol = Chem.MolFromSmiles("")
-        mapping.extend([mol_idx] * mol.GetNumAtoms())
+        num_atoms = mol.GetNumAtoms()
+        if use_components:
+            canonical = Chem.MolToSmiles(mol)
+            group = next(
+                (i for i, frags in enumerate(component_fragments) if canonical in frags),
+                mol_idx,
+            )
+        else:
+            group = mol_idx
+        mapping.extend([group] * num_atoms)
     graph.map = torch.tensor(mapping, dtype=torch.long)
     return graph
 

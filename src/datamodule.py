@@ -1,8 +1,14 @@
+import os
+
+import numpy as np
+import pandas as pd
 import pytorch_lightning as pl
 import torch
 from torch.utils.data import random_split
 from torch_geometric.data import Dataset
 from torch_geometric.loader import DataLoader
+
+from holdout import GROUP_NAMES, assign_holdout_groups
 
 
 class GNNDataModule(pl.LightningDataModule):
@@ -72,6 +78,59 @@ class GNNDataModule(pl.LightningDataModule):
 
         print(f"Created {n_folds}-fold CV split: fold {fold} as validation set")
         print(f"Training samples: {len(self.train_dataset)}, Validation samples: {len(self.val_dataset)}")
+
+    def setup_holdout(self, holdout_config, run_name: str | None = None):
+        """Setup a holdout-group train/val split.
+
+        Validation is the union of four disjoint holdout groups (combination, interpolation,
+        cation and anion). Each accessed graph is tagged with ``data.group`` for later
+        per-group metric calculation. See ``holdout.assign_holdout_groups``.
+
+        Args:
+            holdout_config: mapping with per-group fractions and selection parameters.
+            run_name: if given, the assignment is dumped to ``data/splits/{run_name}_holdout.csv``.
+        """
+        torch.manual_seed(self.seed)
+
+        # Build metadata in dataset-position order; smiles are unique keys robust to blank ids.
+        records = []
+        for i in range(len(self.dataset)):
+            data = self.dataset[i]
+            cation = getattr(data, "cation_smiles", "") or getattr(data, "cation_id", "")
+            anion = getattr(data, "anion_smiles", "") or getattr(data, "anion_id", "")
+            temperature = float(data.temperature) if hasattr(data, "temperature") else 0.0
+            records.append({"position": i, "cation": str(cation), "anion": str(anion), "temperature": temperature})
+        meta = pd.DataFrame(records)
+
+        groups, is_val = assign_holdout_groups(meta, holdout_config, seed=self.seed)
+        group_map = torch.as_tensor(groups, dtype=torch.long)
+
+        base_transform = self.dataset.transform
+
+        def _attach_group(data):
+            data.group = int(group_map[int(data.idx)])
+            if base_transform is not None:
+                data = base_transform(data)
+            return data
+
+        self.dataset.transform = _attach_group
+
+        val_indices = np.nonzero(is_val)[0].tolist()
+        train_indices = np.nonzero(~is_val)[0].tolist()
+        self.train_dataset = torch.utils.data.Subset(self.dataset, train_indices)
+        self.val_dataset = torch.utils.data.Subset(self.dataset, val_indices)  # type: ignore
+
+        if run_name is not None:
+            dump = meta.copy()
+            dump["group"] = groups
+            dump["group_name"] = [GROUP_NAMES[g] for g in groups]
+            dump["is_val"] = is_val
+            os.makedirs("data/splits", exist_ok=True)
+            dump.to_csv(f"data/splits/{run_name}_holdout.csv", index=False)
+
+        print(f"Created holdout split: {len(train_indices)} train, {len(val_indices)} val samples")
+        for gid, name in GROUP_NAMES.items():
+            print(f"  {name}: {int((groups == gid).sum())} samples")
 
     def train_dataloader(self):
         """Return DataLoader for training data."""

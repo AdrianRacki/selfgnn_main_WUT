@@ -10,6 +10,6 @@ class WeightedHuberLoss(HuberLoss):
     def forward(self, input, target, frequency: torch.Tensor | None = None):
         loss = super().forward(input, target)
         if self.weight_by_frq and frequency is not None:
-            loss = loss * 1/(torch.log1p(frequency))
+            loss = loss * 1 / (torch.log1p(frequency))
         loss = loss.mean()
         return loss

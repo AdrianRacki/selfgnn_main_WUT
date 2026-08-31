@@ -6,4 +6,5 @@ defaults:
   - trainer: default
   - metrics: regression
 
+num_mols: 3
 run_name: default

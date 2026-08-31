@@ -18,3 +18,4 @@ optuna_study.db
 results.csv
 results/
 sources/
+splits/

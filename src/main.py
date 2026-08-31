@@ -8,14 +8,23 @@ from datamodule import GNNDataModule
 from module import GraphPredictor
 
 
-def main(experiment_name: str, overrides: list[str] | None = None, predict: bool = True) -> tuple[GraphPredictor, GNNDataModule]:
+def main(
+    experiment_name: str,
+    overrides: list[str] | None = None,
+    predict: bool = True,
+    holdout: bool = False,
+    run_name: str | None = None,
+) -> tuple[GraphPredictor, GNNDataModule]:
     print("Running main")
     print("Loading config")
     config = load_config(experiment_name=experiment_name, overrides=overrides)
     print("Loading data")
     dataset = instantiate(config.data.dataset)
     datamodule = instantiate(config.data.datamodule, dataset=dataset)
-    datamodule.setup()
+    if holdout:
+        datamodule.setup_holdout(config.data.holdout, run_name=run_name or config.run_name)
+    else:
+        datamodule.setup()
     print("Creating model")
     module = GraphPredictor(config)
     callbacks = list(instantiate(config.callbacks).values())
@@ -70,6 +79,11 @@ def parse_args():
         default=False,
         help="Whether to run predictions",
     )
+    parser.add_argument(
+        "--holdout",
+        action="store_true",
+        help="Use the holdout-group train/val split instead of a random split",
+    )
     args, unknown = parser.parse_known_args()
     return args, unknown
 
@@ -85,4 +99,10 @@ if __name__ == "__main__":
         )
     else:
         overrides = [f"run_name={args.run_name}"] + unknown
-        main(experiment_name=args.experiment, overrides=overrides, predict=args.predict)
+        main(
+            experiment_name=args.experiment,
+            overrides=overrides,
+            predict=args.predict,
+            holdout=args.holdout,
+            run_name=args.run_name,
+        )

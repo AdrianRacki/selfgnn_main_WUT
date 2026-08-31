@@ -6,7 +6,9 @@ import torch
 from hydra.utils import instantiate
 from omegaconf import DictConfig
 from torchmetrics import MetricCollection
+from torchmetrics.functional import mean_absolute_error, mean_squared_error, r2_score
 
+from holdout import GROUP_NAMES, GROUP_TRAIN
 from model.base import OUTPUT_KEY
 
 
@@ -39,9 +41,49 @@ class GraphPredictor(L.LightningModule):
         self.smiles = []
         self.y_true = []
 
+        # Buffers for per-group and per-family metrics, computed at epoch end.
+        self._val_buffer = self._new_buffer()
+        self._test_buffer = self._new_buffer()
+
+    @staticmethod
+    def _new_buffer() -> dict[str, list]:
+        return {"pred": [], "true": [], "group": []}
+
+    def _accumulate(self, buffer: dict[str, list], preds: torch.Tensor, batch) -> None:
+        buffer["pred"].append(preds.detach().flatten())
+        buffer["true"].append(batch.y.squeeze().detach().flatten())
+        if hasattr(batch, "group"):
+            buffer["group"].append(batch.group.detach().flatten())
+
+    def _log_subset(self, preds: torch.Tensor, true: torch.Tensor, mask: torch.Tensor, label: str) -> None:
+        count = int(mask.sum())
+        if count < 1:
+            return
+        p, t = preds[mask], true[mask]
+        self.log(f"{label}_MeanAbsoluteError", mean_absolute_error(p, t), batch_size=count)
+        self.log(f"{label}_MeanSquaredError", mean_squared_error(p, t), batch_size=count)
+        if count >= 2:
+            self.log(f"{label}_R2Score", r2_score(p, t), batch_size=count)
+
+    def _log_grouped_metrics(self, buffer: dict[str, list], prefix: str) -> None:
+        if not buffer["pred"]:
+            return
+        preds = torch.cat(buffer["pred"])
+        true = torch.cat(buffer["true"])
+
+        if buffer["group"]:
+            groups = torch.cat(buffer["group"])
+            for gid, name in GROUP_NAMES.items():
+                if gid == GROUP_TRAIN:
+                    continue
+                self._log_subset(preds, true, groups == gid, f"{prefix}_{name}")
+
+        for values in buffer.values():
+            values.clear()
+
     def step(self, batch) -> tuple[dict[str, torch.Tensor], torch.Tensor]:
         x = self(batch)
-        loss = self.loss_fn(x[OUTPUT_KEY], batch.y.squeeze(), frequency=batch.frq)
+        loss = self.loss_fn(x[OUTPUT_KEY], batch.y.squeeze())
         return x, loss
 
     def forward(self, batch) -> dict[str, torch.Tensor]:
@@ -60,7 +102,20 @@ class GraphPredictor(L.LightningModule):
         output = self.valid_metrics(x[OUTPUT_KEY], batch.y.squeeze())
         self.log_dict(output, on_step=False, on_epoch=True, batch_size=self.batch_size)
         self.log("val_loss", loss, batch_size=self.batch_size)
+        self._accumulate(self._val_buffer, x[OUTPUT_KEY], batch)
         return loss
+
+    def on_validation_epoch_end(self) -> None:
+        self._log_grouped_metrics(self._val_buffer, prefix="val")
+
+    def test_step(self, batch) -> torch.Tensor:
+        x, loss = self.step(batch)
+        self.log("test_loss", loss, batch_size=self.batch_size)
+        self._accumulate(self._test_buffer, x[OUTPUT_KEY], batch)
+        return loss
+
+    def on_test_epoch_end(self) -> None:
+        self._log_grouped_metrics(self._test_buffer, prefix="test")
 
     def predict_step(self, batch) -> torch.Tensor:
         x = self(batch)

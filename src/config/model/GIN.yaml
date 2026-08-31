@@ -18,7 +18,7 @@ encoder_layer:
   cross_layers: 1
 pooling_layer:
   _target_: model.pooling.IDACPooling
-  num_mols: 3
+  num_mols: ${num_mols}
   pooling_layer:
     _target_: torch_geometric.nn.aggr.MLPAggregation
     _partial_: true

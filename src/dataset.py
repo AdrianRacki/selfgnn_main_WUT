@@ -66,12 +66,22 @@ class LabeledGraphDataset(InMemoryDataset):
             )
             data.frq = float(smiles_frequency[il_smiles])
             data.y = float(mp)
-            data = add_global_features(self.global_features, data, separate_for_mols=self.separate_global_features)
+            component_smiles = [
+                str(row.get(CATION_SMILES_COLUMN, "")),
+                str(row.get(ANION_SMILES_COLUMN, "")),
+                str(row.get(SOLUTE_SMILES_COLUMN, "")),
+            ]
             data = add_graph_mol_mapping(
                 data,
-                cation_smiles=str(row.get(CATION_SMILES_COLUMN, "")),
-                anion_smiles=str(row.get(ANION_SMILES_COLUMN, "")),
-                solute_smiles=str(row.get(SOLUTE_SMILES_COLUMN, "")),
+                cation_smiles=component_smiles[0],
+                anion_smiles=component_smiles[1],
+                solute_smiles=component_smiles[2],
+            )
+            data = add_global_features(
+                self.global_features,
+                data,
+                separate_for_mols=self.separate_global_features,
+                component_smiles=component_smiles,
             )
             if self.append_temperature_vector:
                 data.temperature = row[TEMPERATURE_COLUMN]

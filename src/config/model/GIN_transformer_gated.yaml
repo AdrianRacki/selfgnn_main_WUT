@@ -40,5 +40,5 @@ projector_layer:
   dim_feedforward: 64
   dropout_rate: 0.25
   out_features: 1
-  append_global_features: false
+  append_global_features: true
   global_features_size: 45  # num_mols * num_global_features

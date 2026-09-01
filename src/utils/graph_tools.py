@@ -149,7 +149,12 @@ def split_global_to_mols(graph: Data) -> list[torch.Tensor]:
     return [graph.g[mol_idx].unsqueeze(0) for mol_idx in range(num_mols)]
 
 
-def add_global_features(global_features: list[str], graph: Data, separate_for_mols: bool = True) -> Data:
+def add_global_features(
+    global_features: list[str],
+    graph: Data,
+    separate_for_mols: bool = True,
+    component_smiles: list[str | None] | None = None,
+) -> Data:
     def _compute(mol, smi):
         g = []
         if "CalcKappa1" in global_features:
@@ -247,6 +252,10 @@ def add_global_features(global_features: list[str], graph: Data, separate_for_mo
     smiles = graph.smiles
     if separate_for_mols:
         mol_smiles_list = smiles.split(".")
+        if component_smiles is not None:
+            grouped_smiles = [smi for smi in component_smiles if _canonical_fragments(smi)]
+            if len(grouped_smiles) >= 2:
+                mol_smiles_list = grouped_smiles
         all_g = []
         for smi in mol_smiles_list:
             mol = Chem.MolFromSmiles(smi)

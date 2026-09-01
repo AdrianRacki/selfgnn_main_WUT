@@ -5,3 +5,12 @@ defaults:
   - override /data: density
 
 num_mols: 2
+
+optimizer:
+  _target_: torch.optim.AdamW
+  lr: 0.01
+  weight_decay: 6.00e-04
+
+model:
+  projector_layer:
+    global_features_size: 30

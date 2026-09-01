@@ -2,7 +2,7 @@ dataset:
   _target_: dataset.LabeledGraphDataset
   root: data
   raw_filename: density_final.csv
-  processed_filename: processed_density_final.pt
+  processed_filename: processed_density_final_v2.pt
   append_temperature_vector: true
   separate_global_features: true
   node_features:

@@ -8,8 +8,8 @@ num_mols: 2
 
 optimizer:
   _target_: torch.optim.AdamW
-  lr: 0.01
-  weight_decay: 6.00e-04
+  lr: 0.001
+  weight_decay: 3.5e-06
 
 model:
   projector_layer:

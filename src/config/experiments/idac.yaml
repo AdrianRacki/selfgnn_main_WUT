@@ -8,5 +8,5 @@ num_mols: 3
 
 optimizer:
   _target_: torch.optim.AdamW
-  lr: 0.01
-  weight_decay: 6.00e-04
+  lr: 0.000465
+  weight_decay: 0.00022

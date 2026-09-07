@@ -4,30 +4,28 @@ from hydra.utils import instantiate
 from config_utils import load_config
 from module import GraphPredictor
 
-EXPERIMENT_NAME = "empty"
+EXPERIMENT_NAME = "viscosity"
 DIRECTION = "minimize"
 
 
 def objective(trial: optuna.trial.Trial) -> float:
 
     # Hyperparameter search space
-    lr = trial.suggest_float("trainer.optimizer.lr", 0.0001, 0.01, log=True)
-    weight_decay = trial.suggest_float("trainer.optimizer.weight_decay", 1e-5, 0.001, log=True)
-    huber_delta = trial.suggest_float("loss.delta", 0.1, 0.3, step=0.05)
+    lr = trial.suggest_float("trainer.optimizer.lr", 0.00005, 0.001, log=True)
+    weight_decay = trial.suggest_float("trainer.optimizer.weight_decay", 1e-6, 0.001, log=True)
 
     overrides = [
         "model=GIN_transformer",
-        "trainer.trainer.max_epochs=50",
+        "trainer.trainer.max_epochs=40",
         f"trainer.optimizer.lr={lr}",
         f"trainer.optimizer.weight_decay={weight_decay}",
-        f"trainer.loss.delta={huber_delta}",
         "run_name=Hptuning",
     ]
 
     config = load_config(experiment_name=EXPERIMENT_NAME, overrides=overrides)
     dataset = instantiate(config.data.dataset)
     datamodule = instantiate(config.data.datamodule, dataset=dataset)
-    datamodule.setup()
+    datamodule.setup_holdout(config.data.holdout, run_name=config.run_name)
     module = GraphPredictor(config)
     callbacks = list(instantiate(config.callbacks).values())
     trainer = instantiate(config.trainer.trainer, callbacks=callbacks, enable_checkpointing=False)
@@ -36,7 +34,9 @@ def objective(trial: optuna.trial.Trial) -> float:
 
 
 if __name__ == "__main__":
-    study = optuna.create_study(study_name="Hptuning", load_if_exists=True, direction=DIRECTION, storage="sqlite:///optuna_study.db")
-    study.optimize(objective, n_trials=100)
+    study = optuna.create_study(
+        study_name="Hptuning", load_if_exists=True, direction=DIRECTION, storage="sqlite:///optuna_study_viscosity.db"
+    )
+    study.optimize(objective, n_trials=50)
     print(study.best_params)
     print(study.best_value)

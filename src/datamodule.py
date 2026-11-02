@@ -82,8 +82,8 @@ class GNNDataModule(pl.LightningDataModule):
     def setup_holdout(self, holdout_config, run_name: str | None = None):
         """Setup a holdout-group train/val split.
 
-        Validation is the union of four disjoint holdout groups (combination, interpolation,
-        cation and anion). Each accessed graph is tagged with ``data.group`` for later
+        Validation is the union of the configured disjoint holdout groups (combination,
+        interpolation, cation, anion and optionally solute). Each accessed graph is tagged with ``data.group`` for later
         per-group metric calculation. See ``holdout.assign_holdout_groups``.
 
         Args:
@@ -98,8 +98,9 @@ class GNNDataModule(pl.LightningDataModule):
             data = self.dataset[i]
             cation = getattr(data, "cation_smiles", "") or getattr(data, "cation_id", "")
             anion = getattr(data, "anion_smiles", "") or getattr(data, "anion_id", "")
+            solute = getattr(data, "solute_smiles", "")
             temperature = float(data.temperature) if hasattr(data, "temperature") else 0.0
-            records.append({"position": i, "cation": str(cation), "anion": str(anion), "temperature": temperature})
+            records.append({"position": i, "cation": str(cation), "anion": str(anion), "solute": str(solute), "temperature": temperature})
         meta = pd.DataFrame(records)
 
         groups, is_val = assign_holdout_groups(meta, holdout_config, seed=self.seed)

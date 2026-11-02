@@ -91,6 +91,7 @@ class LabeledGraphDataset(InMemoryDataset):
             data.anion_id = str(row.get(ANION_ID_COLUMN, ""))
             data.cation_smiles = str(row.get(CATION_SMILES_COLUMN, ""))
             data.anion_smiles = str(row.get(ANION_SMILES_COLUMN, ""))
+            data.solute_smiles = str(row.get(SOLUTE_SMILES_COLUMN, ""))
             data.cation_family = str(row.get(CATION_FAMILY_COLUMN, ""))
             data.anion_family = str(row.get(ANION_FAMILY_COLUMN, ""))
 

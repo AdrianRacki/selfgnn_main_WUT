@@ -1,10 +1,10 @@
 early_stopper:
   _target_: lightning.pytorch.callbacks.EarlyStopping
-  monitor: val_R2Score
+  monitor: val_loss
   min_delta: 0.005
   patience: 500
   verbose: False
-  mode: max
+  mode: min
   strict: True
   check_finite: True
 lr_monitor:

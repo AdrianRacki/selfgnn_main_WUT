@@ -6,10 +6,11 @@ defaults:
 
 num_mols: 2
 
-optimizer:
-  _target_: torch.optim.AdamW
-  lr: 0.00085
-  weight_decay: 1.55e-05
+trainer:
+  optimizer:
+    _target_: torch.optim.AdamW
+    lr: 0.00085
+    weight_decay: 1.55e-05
 
 model:
   projector_layer:

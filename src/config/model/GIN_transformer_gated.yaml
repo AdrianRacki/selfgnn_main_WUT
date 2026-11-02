@@ -13,31 +13,31 @@ embedding_layer:
 encoder_layer:
   _target_: model.gated_encoder.GatedEncoder
   _partial_: true
-  hidden_dim: 64
+  hidden_dim: 32
   num_layers: 2
   n_experts: 4
   encoder_type: "GIN"
   shared_expert: true
   internal_model: "CrossNetV2"
-  cross_layers: 2
+  cross_layers: 1
 pooling_layer:
   _target_: model.pooling.IDACTransformerPooling
   num_mols: ${num_mols}
   pooling_layer:
     _target_: torch_geometric.nn.aggr.MLPAggregation
     _partial_: true
-    in_channels: 64
-    out_channels: 64
+    in_channels: 32
+    out_channels: 32
     max_num_elements: 25
     num_layers: 1
 projector_layer:
   _target_: model.idac_layers.IDACTransformerProjector
   _partial_: true
   num_mols: ${num_mols}
-  d_model: 64
+  d_model: 32
   nhead: 2
   num_transformer_layers: 2
-  dim_feedforward: 64
+  dim_feedforward: 32
   dropout_rate: 0.25
   out_features: 1
   append_global_features: true

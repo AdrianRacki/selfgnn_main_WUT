@@ -2,7 +2,7 @@ dataset:
   _target_: dataset.LabeledGraphDataset
   root: data
   raw_filename: idac_final.csv
-  processed_filename: processed_idac_final.pt
+  processed_filename: processed_idac_final_solute.pt
   append_temperature_vector: true
   separate_global_features: true
   node_features:
@@ -62,9 +62,10 @@ datamodule:
 
 # Holdout fractions of the whole dataset; sum should be <= (1 - data_split).
 holdout:
-  combo: 0.05
-  interp: 0.05
-  cation: 0.05
-  anion: 0.05
+  combo: 0.04
+  interp: 0.04
+  cation: 0.04
+  anion: 0.04
+  solute: 0.04
   interp_val_fraction: 0.25
   popular_quantile: 0.8

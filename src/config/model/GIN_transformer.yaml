@@ -24,7 +24,7 @@ pooling_layer:
     _partial_: true
     in_channels: 32
     out_channels: 32
-    max_num_elements: 25
+    max_num_elements: 60
     num_layers: 1
 projector_layer:
   _target_: model.idac_layers.IDACTransformerProjector
@@ -34,7 +34,7 @@ projector_layer:
   nhead: 2
   num_transformer_layers: 2
   dim_feedforward: 32
-  dropout_rate: 0.25
+  dropout_rate: 0.15
   out_features: 1
   append_global_features: true
   global_features_size: 45  # num_mols * num_global_features

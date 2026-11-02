@@ -22,7 +22,7 @@ class BestMetricsCallback(L.Callback):
         self.best_score = 1000.0
         self.current_epoch = 0
         self.best_metrics = {}
-        self.lead_metric = "val_MeanAbsoluteError"
+        self.lead_metric = "val_loss"
 
     def on_validation_epoch_end(self, trainer, pl_module) -> None:
         current_metrics = trainer.callback_metrics

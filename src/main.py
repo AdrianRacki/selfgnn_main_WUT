@@ -36,7 +36,7 @@ def main(
         trainer.fit(module, datamodule.train_dataloader(), datamodule.val_dataloader())
     if predict or ckpt_path is not None:
         print("Making predictions")
-        trainer.predict(module, datamodule.predict_dataloader(), ckpt_path=ckpt_path)
+        trainer.predict(module, datamodule.predict_dataloader(), ckpt_path=ckpt_path, weights_only=False)
     return module, datamodule
 
 

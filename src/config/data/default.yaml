@@ -63,8 +63,7 @@ datamodule:
 # Holdout fractions of the whole dataset; sum should be <= (1 - data_split).
 holdout:
   combo: 0.05
-  interp: 0.05
+  extrapolate: 0.05
   cation: 0.05
   anion: 0.05
-  interp_val_fraction: 0.25
   popular_quantile: 0.8

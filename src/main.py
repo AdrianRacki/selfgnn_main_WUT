@@ -14,6 +14,7 @@ def main(
     predict: bool = True,
     holdout: bool = False,
     run_name: str | None = None,
+    ckpt_path: str | None = None,
 ) -> tuple[GraphPredictor, GNNDataModule]:
     print("Running main")
     print("Loading config")
@@ -30,11 +31,12 @@ def main(
     callbacks = list(instantiate(config.callbacks).values())
     print("Preparing trainer")
     trainer = instantiate(config.trainer.trainer, callbacks=callbacks)
-    print("Training model")
-    trainer.fit(module, datamodule.train_dataloader(), datamodule.val_dataloader())
-    if predict:
+    if ckpt_path is None:
+        print("Training model")
+        trainer.fit(module, datamodule.train_dataloader(), datamodule.val_dataloader())
+    if predict or ckpt_path is not None:
         print("Making predictions")
-        trainer.predict(module, datamodule.predict_dataloader())
+        trainer.predict(module, datamodule.predict_dataloader(), ckpt_path=ckpt_path)
     return module, datamodule
 
 
@@ -84,6 +86,12 @@ def parse_args():
         action="store_true",
         help="Use the holdout-group train/val split instead of a random split",
     )
+    parser.add_argument(
+        "--ckpt_path",
+        type=str,
+        default=None,
+        help="Checkpoint to load; skips training and runs predict_dataloader",
+    )
     args, unknown = parser.parse_known_args()
     return args, unknown
 
@@ -105,4 +113,5 @@ if __name__ == "__main__":
             predict=args.predict,
             holdout=args.holdout,
             run_name=args.run_name,
+            ckpt_path=args.ckpt_path,
         )

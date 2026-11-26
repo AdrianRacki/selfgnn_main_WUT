@@ -83,7 +83,7 @@ class GNNDataModule(pl.LightningDataModule):
         """Setup a holdout-group train/val split.
 
         Validation is the union of the configured disjoint holdout groups (combination,
-        interpolation, cation, anion and optionally solute). Each accessed graph is tagged with ``data.group`` for later
+        extrapolation, cation, anion and optionally solute and ionic liquid). Each accessed graph is tagged with ``data.group`` for later
         per-group metric calculation. See ``holdout.assign_holdout_groups``.
 
         Args:

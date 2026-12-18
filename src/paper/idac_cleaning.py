@@ -1,23 +1,3 @@
-"""Source-level labelling and fitting of infinite-dilution activity coefficient series.
-
-A series is one cation-anion-solute combination (`smiles`). Rows of a series come
-from one or more sources (`reference_id`). Every source is judged as a whole, never
-point by point, and receives
-
-* ``status``: ``train``, ``test``, ``rejected`` or ``in_review``,
-* ``role``: ``leader``, ``sidecar`` or empty,
-* ``status_reason``: why the status was assigned.
-
-The only temperature model is
-
-    ln(gamma) = A + B / T
-
-The `C ln T` term is deliberately absent: within the 300-340 K window of these
-measurements 1/T and ln T are almost perfectly collinear, and with 5-6 points over
-40-50 K the third parameter is not identifiable. It fits noise and ruins
-extrapolation.
-"""
-
 from __future__ import annotations
 
 import hashlib

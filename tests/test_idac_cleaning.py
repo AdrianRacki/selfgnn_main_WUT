@@ -7,7 +7,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from idac_cleaning import (
+from paper.idac_cleaning import (
     REASON_LEADER_TIE,
     REASON_LEADER_UNFITTABLE,
     REASON_LOW_FIT_QUALITY,

@@ -1,19 +1,3 @@
-"""Manual review decisions for IDAC sources, stored as YAML keyed by smiles.
-
-A template lists every series that is still `in_review` together with the
-information needed to decide (reason, chart file, per-source statistics). Only
-three kinds of keys are read back; everything else is informational:
-
-* ``leader`` (cleaning stage only): reference_id that must lead the series; the
-  sidecar test is rerun against it.
-* ``status`` (series level): ``train``, ``rejected`` or ``test`` for every source
-  of the series that is still ``in_review``.
-* ``sources.<reference_id>.status``: explicit status of one source; always wins.
-
-Rewriting the template keeps decisions already filled in. Entries whose series is
-no longer in review are kept (and marked ``stale``) only if they hold a decision.
-"""
-
 from __future__ import annotations
 
 from pathlib import Path
@@ -22,7 +6,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from idac_cleaning import (
+from .idac_cleaning import (
     REASON_MANUAL,
     STATUS_IN_REVIEW,
     STATUS_REJECTED,

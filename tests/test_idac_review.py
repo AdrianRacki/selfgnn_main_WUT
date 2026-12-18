@@ -9,8 +9,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "src"))
 
-from idac_cleaning import REASON_MANUAL, Source, label_sources, reference_year
-from idac_review import (
+from paper.idac_cleaning import REASON_MANUAL, Source, label_sources, reference_year
+from paper.idac_review import (
     STAGE_CLEANING,
     STAGE_FIT,
     apply_cleaning_review,

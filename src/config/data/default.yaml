@@ -1,8 +1,8 @@
 dataset:
   _target_: dataset.LabeledGraphDataset
   root: data
-  raw_filename: idac_final.csv
-  processed_filename: processed_idac_final.pt
+  raw_filename: idac_clean_fitted.csv
+  processed_filename: processed_idac_clean.pt
   append_temperature_vector: true
   separate_global_features: true
   node_features:

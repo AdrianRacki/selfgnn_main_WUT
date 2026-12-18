@@ -1,5 +1,3 @@
-"""Decision charts for the IDAC source labelling (one chart per series)."""
-
 from __future__ import annotations
 
 from pathlib import Path
@@ -8,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from idac_cleaning import (
+from .idac_cleaning import (
     REASON_MANUAL,
     REASON_SIDECAR_COMPATIBLE,
     REASON_SIDECAR_INCOMPATIBLE,

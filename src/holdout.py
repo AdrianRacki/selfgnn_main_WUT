@@ -14,9 +14,7 @@ Six disjoint validation holdout groups can be carved out of the dataset:
 - Group 5 (solute): whole solutes (never the most popular ones) go to validation.
 - Group 6 (il): whole ionic liquids, i.e. cation/anion pairs with all their solutes (never
   the most popular ones), go to validation. Their cation, anion and solutes still appear in
-  training with other partners. Requires non-empty solutes; without them it equals Group 1.
-
-Groups 1/2/6 cations and anions are kept disjoint from groups 3/4/5.
+  training with other partners.
 """
 
 import numpy as np

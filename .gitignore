@@ -1,6 +1,11 @@
 .vscode
 data/processed
 data/.DS_Store
+/data/predictions/*_predictions.csv
+!/data/predictions/GINcross_meanpool_global_v3_predict_experimental_predictions.csv
+!/data/predictions/GINcross_meanpool_global_v3_predict_fitted_predictions.csv
+/data/splits/*_holdout.csv
+!/data/splits/default_run_holdout.csv
 .GBT
 .gitignore
 .DS_Store

@@ -1,0 +1,133 @@
+id,smiles,iupac_name,family_id,subfamily_id
+"im-1,1",Cn1cc[n+](C)c1,"1,3-dimethyl-1H-imidazol-3-ium",imidazolium,
+"im-2,1",CCn1cc[n+](C)c1,1-ethyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-3,1",CCC[n+]1ccn(C)c1,1-methyl-3-propyl-1H-imidazol-3-ium,imidazolium,
+"im-2,1,1",CCn1cc[n+](C)c1C,"1-ethyl-2,3-dimethyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-3,1,1",CCC[n+]1ccn(C)c1C,"1,2-dimethyl-3-propyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-4,1",CCCCn1cc[n+](C)c1,1-butyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-4s,1",CCC(C)n1cc[n+](C)c1,1-butan-2-yl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-4t,1",C[n+]1ccn(C(C)(C)C)c1,1-tert-butyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-4,1,1",CCCCn1cc[n+](C)c1C,"1-butyl-2,3-dimethyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-4,4",CCCCn1cc[n+](CCCC)c1,"1,3-dibutyl-1H-imidazol-3-ium",imidazolium,
+"im-6,1",CCCCCC[n+]1ccn(C)c1,3-hexyl-1-methyl-1H-imidazol-3-ium,imidazolium,
+"im-7,1",CCCCCCC[n+]1ccn(C)c1,3-heptyl-1-methyl-1H-imidazol-3-ium,imidazolium,
+"im-6,1,1",CCCCCC[n+]1ccn(C)c1C,"3-hexyl-1,2-dimethyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-8,1",CCCCCCCCn1cc[n+](C)c1,3-methyl-1-octyl-1H-imidazol-3-ium,imidazolium,
+"im-8,1,1",CCCCCCCC[n+]1ccn(C)c1C,"1,2-dimethyl-3-octyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-10,1",CCCCCCCCCCn1cc[n+](C)c1,1-decyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-10,10,1",CCCCCCCCCCn1cc[n+](CCCCCCCCCC)c1C,"1,3-didecyl-2-methyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-12,1",CCCCCCCCCCCCn1cc[n+](C)c1,1-dodecyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-14,1",CCCCCCCCCCCCCCn1cc[n+](C)c1,3-methyl-1-tetradecyl-1H-imidazol-3-ium,imidazolium,
+"im-16,1",CCCCCCCCCCCCCCCCn1cc[n+](C)c1,1-hexadecyl-3-methyl-1H-imidazol-3-ium,imidazolium,
+"im-a,1",C=CCn1cc[n+](C)c1,3-methyl-1-(prop-2-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-a,8",C=CCn1cc[n+](CCCCCCCC)c1,3-octyl-1-(prop-2-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-a,10",C=CCn1cc[n+](CCCCCCCCCC)c1,3-decyl-1-(prop-2-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-a,12",C=CCn1cc[n+](CCCCCCCCCCCC)c1,3-dodecyl-1-(prop-2-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-chc(ch3)2,1",CC(C)=C[n+]1ccn(C)c1,1-methyl-3-(2-methylprop-1-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-v,a",C=CCn1cc[n+](C=C)c1,3-ethenyl-1-(prop-2-en-1-yl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1ph,1",C[n+]1ccn(Cc2ccccc2)c1,1-benzyl-3-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-2oh,1",C[n+]1ccn(CCO)c1,1-(2-hydroxyethyl)-3-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3oh,1",C[n+]1ccn(CCCO)c1,1-(3-hydroxypropyl)-3-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-o1,o1",COn1cc[n+](OC)c1,"1,3-dimethoxy-1H-imidazol-3-ium",imidazolium,functionalized imidazolium
+"im-1o6,1",CCCCCCOC[n+]1ccn(C)c1,3-[(hexyloxy)methyl]-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1o3,1",CCCOC[n+]1ccn(C)c1,1-methyl-3-(propoxymethyl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1o3,1ph",CCCOC[n+]1ccn(Cc2ccccc2)c1,1-benzyl-3-(propoxymethyl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1o6,1o6",CCCCCCOCn1cc[n+](COCCCCCC)c1,"1,3-bis[(hexyloxy)methyl]-1H-imidazol-3-ium",imidazolium,functionalized imidazolium
+"im-2o1,1",COCC[n+]1ccn(C)c1,3-(2-methoxyethyl)-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1o3,8,1",CCCCCCCCn1cc[n+](COCCC)c1C,2-methyl-1-octyl-3-(propoxymethyl)-1H-imidazol-3-ium,imidazolium,C2-methyl imidazolium
+"im-2cl,1",Cn1cc[n+](CCCl)c1,3-(2-chloroethyl)-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3cn,1",Cn1cc[n+](CCCC#N)c1,3-(3-cyanopropyl)-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3cn,1,1",Cc1n(C)cc[n+]1CCCC#N,"3-(3-cyanopropyl)-1,2-dimethyl-1H-imidazol-3-ium",imidazolium,C2-methyl imidazolium
+"im-3coo1,1",COC(=O)CCC[n+]1ccn(C)c1,3-(4-methoxy-4-oxobutyl)-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3oacryll,1",C=CC(=O)OCCCn1cc[n+](C)c1,3-methyl-1-[3-(prop-2-enoyloxy)propyl]-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-6oacryll,1",C=C(C)C(=O)OCCCCCCn1cc[n+](C)c1,3-methyl-1-{6-[(2-methylprop-2-enoyl)oxy]hexyl}-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-4so3h,1",Cn1cc[n+](CCCCS(=O)(=O)O)c1,1-methyl-3-(4-sulfobutyl)-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-1tms,1",C[n+]1ccn(C[Si](C)(C)C)c1,3-methyl-1-[(trimethylsilyl)methyl]-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3b(oh)2,1",C[n+]1ccn(CCCB(O)O)c1,3-[3-(dihydroxyboranyl)propyl]-1-methyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3b(oh)2,8",CCCCCCCC[n+]1ccn(CCCB(O)O)c1,1-[3-(dihydroxyboranyl)propyl]-3-octyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3b(oh)2,10",CCCCCCCCCC[n+]1ccn(CCCB(O)O)c1,3-decyl-1-[3-(dihydroxyboranyl)propyl]-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+"im-3b(oh)2,12",CCCCCCCCCCCC[n+]1ccn(CCCB(O)O)c1,1-[3-(dihydroxyboranyl)propyl]-3-dodecyl-1H-imidazol-3-ium,imidazolium,functionalized imidazolium
+dc[im-1]2-1o3o1,Cn1cc[n+](COCCCOC[n+]2ccn(C)c2)c1,1-methyl-3-({3-[(1-methyl-1H-imidazol-3-ium-3-yl)methoxy]propoxy}methyl)-1H-imidazol-3-ium,imidazolium,dicationic imidazolium
+"dc[im-8,1]2-1o3o1",CCCCCCCCn1cc[n+](COCCCOC[n+]2ccn(CCCCCCCC)c2C)c1C,2-methyl-3-({3-[(2-methyl-1-octyl-1H-imidazol-3-ium-3-yl)methoxy]propoxy}methyl)-1-octyl-1H-imidazol-3-ium,imidazolium,dicationic imidazolium
+dc[im-1ph]2-1o3o1,c1ccc(Cn2cc[n+](COCCCOC[n+]3ccn(Cc4ccccc4)c3)c2)cc1,1-benzyl-3-({3-[(1-benzyl-1H-imidazol-3-ium-3-yl)methoxy]propoxy}methyl)-1H-imidazol-3-ium,imidazolium,dicationic imidazolium
+tc[mutelet1a],Cn1cc[n+](COCC(COC[n+]2ccn(C)c2)OC[n+]2ccn(C)c2)c1,"3-[({1,3-bis[(1-methyl-1H-imidazol-3-ium-3-yl)methoxy]propan-2-yl}oxy)methyl]-1-methyl-1H-imidazol-3-ium",imidazolium,tricationic imidazolium
+tc[mutelet1c],CCCCCCCCn1cc[n+](COCC(COC[n+]2ccn(CCCCCCCC)c2C)OC[n+]2ccn(CCCCCCCC)c2C)c1,"3-[({1,3-bis[(2-methyl-1-octyl-1H-imidazol-3-ium-3-yl)methoxy]propan-2-yl}oxy)methyl]-2-methyl-1-octyl-1H-imidazol-3-ium",imidazolium,tricationic imidazolium
+tc[mutelet1e],c1ccc(Cn2cc[n+](COCC(COC[n+]3ccn(Cc4ccccc4)c3)OC[n+]3ccn(Cc4ccccc4)c3)c2)cc1,"1-benzyl-3-[({1,3-bis[(1-benzyl-1H-imidazol-3-ium-3-yl)methoxy]propan-2-yl}oxy)methyl]-1H-imidazol-3-ium",imidazolium,tricationic imidazolium
+tc[mutelet2a],CN(C)c1cc[n+](COCC(COC[n+]2ccc(N(C)C)cc2)OC[n+]2ccc(N(C)C)cc2)cc1,"1-{[2,3-bis({[4-(dimethylamino)pyridin-1-ium-1-yl]methoxy})propoxy]methyl}-4-(dimethylamino)pyridin-1-ium",pyridinium,tricationic pyridinium
+py,c1cc[nH+]cc1,pyridinium,pyridinium,
+py-2,CC[n+]1ccccc1,1-ethylpyridin-1-ium,pyridinium,
+py-4,CCCC[n+]1ccccc1,1-butylpyridin-1-ium,pyridinium,
+py-5,CCCCC[n+]1ccccc1,1-pentylpyridin-1-ium,pyridinium,
+py-6,CCCCCC[n+]1ccccc1,1-hexylpyridin-1-ium,pyridinium,
+py-8,CCCCCCCC[n+]1ccccc1,1-octylpyridin-1-ium,pyridinium,
+"py-2,1[3]",CC[n+]1cccc(C)c1,1-ethyl-3-methylpyridin-1-ium,pyridinium,ring-substituted pyridinium
+"py-4,1[3]",CCCC[n+]1cccc(C)c1,1-butyl-3-methylpyridin-1-ium,pyridinium,ring-substituted pyridinium
+"py-4,1[4]",CCCC[n+]1ccc(C)cc1,1-butyl-4-methylpyridin-1-ium,pyridinium,ring-substituted pyridinium
+"py-6,1[3]",CCCCCC[n+]1cccc(C)c1,1-hexyl-3-methylpyridin-1-ium,pyridinium,ring-substituted pyridinium
+py-3oh,OCCC[n+]1ccccc1,1-(3-hydroxypropyl)pyridin-1-ium,pyridinium,
+py-2o1,COCC[n+]1ccccc1,1-(2-methoxyethyl)pyridin-1-ium,pyridinium,
+py-3cn,N#CCCC[n+]1ccccc1,1-(3-cyanopropyl)pyridin-1-ium,pyridinium,
+"py-4,cn[4]",CCCC[n+]1ccc(C#N)cc1,4-cyano-1-butylpyridin-1-ium,pyridinium,ring-substituted pyridinium
+"py-1o3,dma[4]",CCCOC[n+]1ccc(N(C)C)cc1,4-(dimethylamino)-1-(propoxymethyl)pyridin-1-ium,pyridinium,ring-substituted pyridinium
+dc[py-dma[4]]2-1o3o1,CN(C)c1cc[n+](COCCCOC[n+]2ccc(N(C)C)cc2)cc1,4-(dimethylamino)-1-[(3-{[4-(dimethylamino)pyridin-1-ium-1-yl]methoxy}propoxy)methyl]pyridin-1-ium,pyridinium,dicationic pyridinium
+quini-6,CCCCCC[n+]1ccc2ccccc2c1,2-hexylisoquinolin-2-ium,fused pyridinium,isoquinolinium
+quini-8,CCCCCCCC[n+]1ccc2ccccc2c1,2-octylisoquinolin-2-ium,fused pyridinium,isoquinolinium
+quinuc-6,CCCCCC[N+]12CCC(CC1)CC2,1-hexyl-1-azabicyclo[2.2.2]octan-1-ium,azabicyclic ammonium,quinuclidinium
+quinuc-8,CCCCCCCC[N+]12CCC(CC1)CC2,1-octyl-1-azabicyclo[2.2.2]octan-1-ium,azabicyclic ammonium,quinuclidinium
+n-2,CC[NH3+],ethanaminium,ammonium,primary ammonium
+"n-3,3i,1,1",CCC[N+](C)(C)C(C)C,dimethyl(propan-2-yl)propylazanium,ammonium,
+"n-4,1,1,1",CCCC[N+](C)(C)C,butyltrimethylazanium,ammonium,
+"n-4,4,4,1",CCCC[N+](C)(CCCC)CCCC,tributyl(methyl)azanium,ammonium,
+"n-6,1,1,1",CCCCCC[N+](C)(C)C,hexyltrimethylazanium,ammonium,
+"n-6,3i,1,1",CCCCCC[N+](C)(C)C(C)C,hexyldimethyl(propan-2-yl)azanium,ammonium,
+"n-6,4,4,4",CCCCCC[N+](CCCC)(CCCC)CCCC,tributyl(hexyl)azanium,ammonium,
+"n-8,1,1,1",CCCCCCCC[N+](C)(C)C,trimethyl(octyl)azanium,ammonium,
+"n-8,2,2,2",CCCCCCCC[N+](CC)(CC)CC,triethyl(octyl)azanium,ammonium,
+"n-8,8,8,1",CCCCCCCC[N+](C)(CCCCCCCC)CCCCCCCC,methyltrioctylazanium,ammonium,
+"n-8,8,8,8",CCCCCCCC[N+](CCCCCCCC)(CCCCCCCC)CCCCCCCC,tetraoctylazanium,ammonium,
+"n-10,1,1,1",CCCCCCCCCC[N+](C)(C)C,decyltrimethylazanium,ammonium,
+"n-10,10,1,1",CCCCCCCCCC[N+](C)(CCCCCCCCCC)CCCCCCCCCC,bis(decyl)dimethylazanium,ammonium,
+"n-2oh,3i,1,1",CC(C)[N+](C)(C)CCO,(2-hydroxyethyl)dimethyl(propan-2-yl)azanium,ammonium,
+"n-2oh,1,1,1",C[N+](C)(C)CCO,(2-hydroxyethyl)trimethylazanium,ammonium,
+"n-2oh,2,1,1",CC[N+](C)(C)CCO,ethyl(2-hydroxyethyl)dimethylazanium,ammonium,
+"n-2o1,2,1,1",CC[N+](C)(C)CCOC,ethyl(2-methoxyethyl)dimethylazanium,ammonium,
+"n-2o1,2,2,1",CC[N+](C)(CC)CCOC,diethyl(2-methoxyethyl)methylazanium,ammonium,
+"n-2o2oh,[2o]22oh,13,1",CCCCCCCCCCCCC[N+](C)(CCOCCO)CCOCCOCCO,"1,14-dihydroxy-9-methyl-9-tridecyl-3,6,12-trioxa-9-azatetradecan-9-ium",ammonium,
+"n-2oph,12,1,1",CCCCCCCCCCCC[N+](C)(C)CCOc1ccccc1,dodecyl-dimethyl-(2-phenoxyethyl)azanium,ammonium,
+"n-1cn,3i,1,1",CC(C)[N+](C)(C)CC#N,(cyanomethyl)dimethyl(propan-2-yl)azanium,ammonium,
+"dc[n-3i,1,1]2-9",CC(C)[N+](C)(C)CCCCCCCCC[N+](C)(C)C(C)C,{9-[dimethyl(propan-2-yl)azaniumyl]nonyl}dimethyl(propan-2-yl)azanium,ammonium,dicationic ammonium
+"pyr-2,1",CC[N+]1(C)CCCC1,1-ethyl-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-3,1",CCC[N+]1(C)CCCC1,1-methyl-1-propylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-4,1",CCCC[N+]1(C)CCCC1,1-butyl-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-5,1",CCCCC[N+]1(C)CCCC1,1-methyl-1-pentylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-6,1",CCCCCC[N+]1(C)CCCC1,1-hexyl-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-8,1",CCCCCCCC[N+]1(C)CCCC1,1-methyl-1-octylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-10,1",CCCCCCCCCC[N+]1(C)CCCC1,1-decyl-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-2o1,1",COCC[N+]1(C)CCCC1,1-(2-methoxyethyl)-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-2oh,1",C[N+]1(CCO)CCCC1,1-(2-hydroxyethyl)-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pyr-3cn,1",C[N+]1(CCCC#N)CCCC1,1-(3-cyanopropyl)-1-methylpyrrolidin-1-ium,pyrrolidinium,
+"pip-3,1",CCC[N+]1(C)CCCCC1,1-methyl-1-propylpiperidin-1-ium,piperidinium,
+"pip-4,1",CCCC[N+]1(C)CCCCC1,1-butyl-1-methylpiperidin-1-ium,piperidinium,
+"pip-5,1",CCCCC[N+]1(C)CCCCC1,1-methyl-1-pentylpiperidin-1-ium,piperidinium,
+"pip-6,1",CCCCCC[N+]1(C)CCCCC1,1-hexyl-1-methylpiperidin-1-ium,piperidinium,
+"pip-2o1,1",COCC[N+]1(C)CCCCC1,1-(2-methoxyethyl)-1-methylpiperidin-1-ium,piperidinium,
+"pyrro-1epoxy,1",C[N+]1(CC2CO2)CCCC1=O,1-methyl-1-[(oxiran-2-yl)methyl]-2-oxopyrrolidin-1-ium,pyrrolidinium,oxopyrrolidinium
+dabco-6,CCCCCC[N+]12CCN(CC1)CC2,"1-hexyl-1,4-diazabicyclo[2.2.2]octan-1-ium",azabicyclic ammonium,DABCO ammonium
+dbnh,C1C[NH+]=C2CCCN2C1,"2H,3H,4H,6H,7H,8H-pyrrolo[1,2-a]pyrimidin-1-ium",superbase-derived cations,DBN amidinium
+tbdh-1,C[N+]1=C2NCCCN2CCC1,"1-methyl-3,4,6,7,8,9-hexahydro-2H-pyrimido[1,2-a]pyrimidin-1-ium",superbase-derived cations,TBD guanidinium
+"mo-2,1",CC[N+]1(C)CCOCC1,4-ethyl-4-methylmorpholin-4-ium,morpholinium,
+"mo-4,1",CCCC[N+]1(C)CCOCC1,4-butyl-4-methylmorpholin-4-ium,morpholinium,
+"mo-8,1",CCCCCCCC[N+]1(C)CCOCC1,4-methyl-4-octylmorpholin-4-ium,morpholinium,
+"mo-10,1",CCCCCCCCCC[N+]1(C)CCOCC1,4-decyl-4-methylmorpholin-4-ium,morpholinium,
+"mo-3oh,1",C[N+]1(CCCO)CCOCC1,4-(3-hydroxypropyl)-4-methylmorpholin-4-ium,morpholinium,
+"mo-2o1,1",COCC[N+]1(C)CCOCC1,4-(2-methoxyethyl)-4-methylmorpholin-4-ium,morpholinium,
+"mo-3cn,1",C[N+]1(CCCC#N)CCOCC1,4-(3-cyanopropyl)-4-methylmorpholin-4-ium,morpholinium,
+"p-4,4,4,1",CCCC[P+](C)(CCCC)CCCC,tributyl(methyl)phosphanium,phosphonium,
+"p-4,4,4,2",CCCC[P+](CC)(CCCC)CCCC,tributyl(ethyl)phosphonium,phosphonium,
+"p-4i,4i,4i,1",CC(C)C[P+](C)(CC(C)C)CC(C)C,methyltris(2-methylpropyl)phosphanium,phosphonium,
+"p-6,4,4,4",CCCCCC[P+](CCCC)(CCCC)CCCC,hexyl(tributyl)phosphanium,phosphonium,
+"p-8,8,8,1",CCCCCCCC[P+](C)(CCCCCCCC)CCCCCCCC,methyltrioctylphosphanium,phosphonium,
+"p-14,4,4,4",CCCCCCCCCCCCCC[P+](CCCC)(CCCC)CCCC,tributyl(tetradecyl)phosphanium,phosphonium,
+"p-14,6,6,6",CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC,trihexyl(tetradecyl)phosphanium,phosphonium,
+"s-2,2,2",CC[S+](CC)CC,triethylsulfanium,sulfonium,
+"cprop-(n-2,2),(n-2,2),(n-2,2)",CCN(CC)c1c(N(CC)CC)[c+]1N(CC)CC,tris(diethylamino)cycloprop-2-en-1-ylium,cyclopropenium,trisaminocyclopropenium

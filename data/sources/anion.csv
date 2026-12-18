@@ -1,0 +1,46 @@
+id,smiles,iupac_name,family_id,subfamily_id
+fsa,O=S(=O)(F)[N-]S(=O)(=O)F,bis(fluorosulfonyl)azanide,imides,fluorosulfonyl
+ntf2,O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F,bis(trifluoromethylsulfonyl)azanide,imides,trifluoromethylsulfonyl
+npf2,O=S(=O)([N-]S(=O)(=O)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,bis(pentafluoroethylsulfonyl)azanide,imides,pentafluoroethylsulfonyl
+dca,N#C[N-]C#N,dicyanoazanide,dicyanamides,
+ccn3,N#C[C-](C#N)C#N,tricyanomethide,carbanions,cyano-stabilized
+bf4,F[B-](F)(F)F,tetrafluoroborate,borates,fluoroborates
+bob,O=C1O[B-]2(OC1=O)OC(=O)C(=O)O2,"tetraoxo-1,4,6,9-tetraoxa-5-boraspiro[4.4]nonan-5-uide",borates,organoborates
+tcb,N#C[B-](C#N)(C#N)C#N,tetracyanoboranuide,borates,cyanoborates
+pf6,F[P-](F)(F)(F)(F)F,hexafluorophosphate,organophosphorus,fluorophosphates
+fap,FC(F)(F)C(F)(F)[P-](F)(F)(F)(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,trifluorotris(pentafluoroethyl)-λ-phosphanuide,organophosphorus,fluoroalkyl
+so3-1,CS(=O)(=O)[O-],methanesulfonate,organosulfur,sulfonates
+so3-ph1,Cc1ccc(S(=O)(=O)[O-])cc1,4-methylbenzene-1-sulfonate,organosulfur,sulfonates
+dbs,CCCCCCCCCCCCc1ccccc1S(=O)(=O)[O-],2-dodecylbenzene-1-sulfonate,organosulfur,sulfonates
+hso4,O=S(=O)([O-])O,hydrogen sulfate,inorganic oxyanions,sulfates
+cs,CC1(C)[C@@H]2CC[C@@]1(C[SH](=O)([O-])O)C(=O)C2,"[(1S,4R)-7,7-dimethyl-2-oxo-1-bicyclo[2.2.1]heptanyl]methanesulfonate",organosulfur,sulfonates
+so4-1,COS(=O)(=O)[O-],methyl sulfate,organosulfur,alkyl sulfates
+so4-2,CCOS(=O)(=O)[O-],ethyl sulfate,organosulfur,alkyl sulfates
+so4-8,CCCCCCCCOS(=O)(=O)[O-],octyl sulfate,organosulfur,alkyl sulfates
+so4-2o1,COCCOS(=O)(=O)[O-],2-methoxyethyl sulfate,organosulfur,alkyl sulfates
+so4-2o2,CCOCCOS(=O)(=O)[O-],2-ethoxyethyl sulfate,organosulfur,alkyl sulfates
+so4-[2o]21,COCCOCCOS(=O)(=O)[O-],2-(2-methoxyethoxy)ethyl sulfate,organosulfur,alkyl sulfates
+"po2-o1,o1",COP(=O)([O-])OC,dimethyl phosphate,organophosphorus,phosphates
+"po2-o2,o2",CCOP(=O)([O-])OCC,diethyl phosphate,organophosphorus,phosphates
+"po2-o4,o4",CCCCOP(=O)([O-])OCCCC,dibutyl phosphate,organophosphorus,phosphates
+po3h-1,CO[PH](=O)[O-],methyl phosphite,organophosphorus,phosphites
+po3h-2,CCO[PH](=O)[O-],ethyl phosphite,organophosphorus,phosphites
+"po2-8i,8i",CC(CC(C)(C)C)CP(=O)([O-])CC(C)CC(C)(C)C,"bis(2,4,4-trimethylpentyl)phosphinate",organophosphorus,phosphinates
+otf,O=S(=O)([O-])C(F)(F)F,trifluoromethanesulfonate,organosulfur,sulfonates
+fecl4,[Cl][Fe-]([Cl])([Cl])[Cl],tetrachloroferrate (III),metal complexes,halometallates
+cobr4,[Br][Co-2]([Br])([Br])[Br],tetrabromocobaltate (II),metal complexes,halometallates
+sbf6,[F][Sb-]([F])([F])([F])([F])[F],hexafluoroantimonate (V),metal complexes,halometallates
+cl,[Cl-],chloride,inorganic simple,halide
+br,[Br-],bromide,inorganic simple,halide
+clo4,[O-][Cl+3]([O-])([O-])[O-],perchlorate,inorganic oxyanions,
+no3,O=[N+]([O-])[O-],nitrate,inorganic oxyanions,
+scn,N#C[S-],thiocyanate,inorganic simple,pseudohalide
+ac,CC(=O)[O-],acetate,carboxylates,
+14ac,CCCCCCCCCCCCCCCC(=O)[O-],palmitate,carboxylates,
+16ac,CCCCCCCCCCCCCCCCCC(=O)[O-],stearate,carboxylates,
+"ph-coo[1],sh[2]",O=C([O-])c1ccccc1S,2-mercaptobenzoate (thiosalicylate),carboxylates,
+tfa,O=C([O-])C(F)(F)F,trifluoroacetate,carboxylates,
+tfa-3[f],O=C([O-])C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,nonafluoropentanoate,carboxylates,
+la,C[C@H](O)C(=O)[O-],(S)-lactate,carboxylates,
+tdi,N#Cc1nc(C(F)(F)F)[n-]c1C#N,"4,5-dicyano-2-(trifluoromethyl)-1H-imidazol-1-ide",heterocycles,imidazolide
+coscn4,S=C=[N][Co-2]([N]=C=S)([N]=C=S)[N]=C=S,tetraisothiocyanatocobaltdiuide,metal complexes,coordination

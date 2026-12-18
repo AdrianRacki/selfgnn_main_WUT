@@ -1,0 +1,1130 @@
+# IDAC manual review (cleaning stage). Generated; filled decisions survive regeneration.
+# Fill only these keys (leave null to keep the series in review):
+#   leader: <reference_id>          cleaning stage only; reruns the sidecar test against it
+#   status: train|rejected|test      applies to every source of the series still in review
+#   sources.<ref>.status: train|rejected|test   explicit per-source decision, always wins
+#   note: free text
+# Everything else is information. Unresolved series are rejected at the start of the fit stage
+# (cleaning file) or before the final export (fit file).
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.C1CCCCC1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_C1CCCCC1_12cace903c91.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.C1CCOC1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_C1CCOC1_b142be8c0f9b.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.C=CCCCCCCCC:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_C_CCCCCCCCC_aedc33b32331.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CC#N:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CC_N_7a270b84e444.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CC(C)=O:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CC_C_O_9460ff23056b.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCC(C)=O:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCC_C_O_ef487f813548.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCCCCCC:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCCCCCC_63de1aaaec5b.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCCCCCCCC:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCCCCCCCC_fc6bbeb83516.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCCCCCCCCC:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCCCCCCCCC_96aa4fe53696.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCCCO:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCCCO_bab6368548bc.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCCO:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCCO_5a1ace5e96be.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCO:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCO_c3dc72318b53.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.CCc1ccccc1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_CCc1ccccc1_e03791162172.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.Cc1ccc(C)cc1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_Cc1ccc_C_cc1_cfa669b2e81c.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.Cc1cccc(C)c1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_Cc1cccc_C_c1_dc3a4c661382.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.Cc1ccccc1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_Cc1ccccc1_436468994d9f.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.Cc1ccccc1C:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_Cc1ccccc1C_0ddbd96b18e8.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCCCCCCCCCCC[P+](CCCCCC)(CCCCCC)CCCCCC.N#C[N-]C#N.c1ccccc1:
+  reason: leader_tie
+  chart: in_review/CCCCCCCCCCCCCC_P_CCCCCC_CCCCCC_CCCCCC_N_C_N_C_N_c1ccccc1_f71ac8285401.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    kabane-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.15
+      t_max: 343.15
+      year: 2019
+      delta: null
+      threshold: null
+    ronco-2019:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.0
+      t_max: 343.0
+      year: 2019
+      delta: null
+      threshold: null
+CCCCn1cc[n+](C)c1.O=S(=O)([O-])C(F)(F)F.CCCO:
+  reason: leader_tie
+  chart: in_review/CCCCn1cc_n_C_c1_O_S_O_O_C_F_F_F_CCCO_f0138a4025b3.png
+  leader: null
+  status: train
+  note: ''
+  sources:
+    domanska-2008a:
+      status: null
+      current: in_review
+      role: null
+      n_points: 7
+      t_min: 308.15
+      t_max: 368.15
+      year: 2008
+      delta: null
+      threshold: null
+    ge-2008a:
+      status: null
+      current: in_review
+      role: null
+      n_points: 7
+      t_min: 303.15
+      t_max: 363.15
+      year: 2008
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.C1=CCCCC1:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_C1_CCCCC1_71726b90410e.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.C1CCCCC1:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_C1CCCCC1_6f9ff8b8723d.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    deenadayalu-2005:
+      status: rejected
+      current: in_review
+      role: null
+      n_points: 2
+      t_min: 303.15
+      t_max: 318.15
+      year: 2005
+      delta: null
+      threshold: null
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.9
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: rejected
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CC(C)=O:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CC_C_O_255649dc3e22.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 344.0
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CC(C)O:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CC_C_O_59490ef8fddb.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 344.0
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CCCCCC:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CCCCCC_34050b4dc21f.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    deenadayalu-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 2
+      t_min: 303.15
+      t_max: 318.15
+      year: 2005
+      delta: null
+      threshold: null
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.9
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: rejected
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CCCCCCC:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CCCCCCC_10b0bfa75a57.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    deenadayalu-2005:
+      status: rejected
+      current: in_review
+      role: null
+      n_points: 2
+      t_min: 303.15
+      t_max: 318.15
+      year: 2005
+      delta: null
+      threshold: null
+    heintz-2002:
+      status: train
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.9
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: train
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: rejected
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CCCO:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CCCO_1ba09b1048e9.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.9
+      t_max: 344.2
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CCO:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CCO_ea640b0d420c.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.CO:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_CO_2e6fde51e143.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    deenadayalu-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 2
+      t_min: 303.15
+      t_max: 318.15
+      year: 2005
+      delta: null
+      threshold: null
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.7
+      t_max: 343.9
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.Cc1ccccc1:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_Cc1ccccc1_9e04a322c187.png
+  leader: null
+  status: rejected
+  note: ''
+  sources:
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 343.7
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.c1ccccc1:
+  reason: leader_tie
+  chart: in_review/CCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_c1ccccc1_0c88422bb69e.png
+  leader: heintz-2002
+  status: null
+  note: ''
+  sources:
+    deenadayalu-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 2
+      t_min: 303.15
+      t_max: 318.15
+      year: 2005
+      delta: null
+      threshold: null
+    heintz-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 313.8
+      t_max: 344.1
+      year: 2002
+      delta: null
+      threshold: null
+    krummen-2002:
+      status: null
+      current: in_review
+      role: null
+      n_points: 4
+      t_min: 293.15
+      t_max: 323.15
+      year: 2002
+      delta: null
+      threshold: null
+    mutelet-2005:
+      status: null
+      current: in_review
+      role: null
+      n_points: 1
+      t_min: 313.15
+      t_max: 313.15
+      year: 2005
+      delta: null
+      threshold: null
+CCCCn1cc[n+](C)c1.CC(=O)[O-].O:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_CC_O_O_O_be3063e49a62.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    khan-2014:
+      status: null
+      current: train
+      role: leader
+      n_points: 4
+      t_min: 333.0
+      t_max: 393.0
+      year: 2014
+      delta: null
+      threshold: null
+    passos-2014:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 298.15
+      t_max: 298.15
+      year: 2014
+      delta: 0.0224
+      threshold: 0.3
+CCCCn1cc[n+](C)c1.CS(=O)(=O)[O-].O:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_CS_O_O_O_O_108244ffbc40.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    khan-2014:
+      status: null
+      current: train
+      role: leader
+      n_points: 4
+      t_min: 333.0
+      t_max: 393.0
+      year: 2014
+      delta: null
+      threshold: null
+    martins-2015:
+      status: null
+      current: rejected
+      role: sidecar
+      n_points: 4
+      t_min: 358.15
+      t_max: 388.15
+      year: 2015
+      delta: 0.4157
+      threshold: 0.2688
+    passos-2014:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 298.15
+      t_max: 298.15
+      year: 2014
+      delta: -0.0031
+      threshold: 0.2688
+CCCCn1cc[n+](C)c1.O=C([O-])C(F)(F)F.O:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_O_C_O_C_F_F_F_O_742e366ed8ee.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    khan-2014:
+      status: null
+      current: train
+      role: leader
+      n_points: 4
+      t_min: 333.0
+      t_max: 393.0
+      year: 2014
+      delta: null
+      threshold: null
+    passos-2014:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 298.15
+      t_max: 298.15
+      year: 2014
+      delta: 0.0026
+      threshold: 0.2219
+CCCCn1cc[n+](C)c1.O=S(=O)([N-]S(=O)(=O)C(F)(F)F)C(F)(F)F.C1CCOC1:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_O_S_O_N_S_O_O_C_F_F_F_C_F_F_F_C1CCOC1_49053aa5dda7.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    stark-2012:
+      status: null
+      current: train
+      role: leader
+      n_points: 2
+      t_min: 333.15
+      t_max: 343.15
+      year: 2012
+      delta: null
+      threshold: null
+    zhang-2007:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 323.0
+      t_max: 323.0
+      year: 2007
+      delta: -0.1444
+      threshold: 0.2265
+CCCCn1cc[n+](C)c1.[Br-].O:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_Br_O_f79c35daf3f3.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    khan-2014:
+      status: null
+      current: train
+      role: leader
+      n_points: 4
+      t_min: 333.0
+      t_max: 393.0
+      year: 2014
+      delta: null
+      threshold: null
+    passos-2014:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 298.15
+      t_max: 298.15
+      year: 2014
+      delta: 0.0013
+      threshold: 0.3
+CCCCn1cc[n+](C)c1.[Cl-].O:
+  reason: sidecar_gap
+  chart: in_review/CCCCn1cc_n_C_c1_Cl_O_1b255841420c.png
+  leader: null
+  status: null
+  note: ''
+  sources:
+    khan-2014:
+      status: null
+      current: train
+      role: leader
+      n_points: 4
+      t_min: 333.0
+      t_max: 393.0
+      year: 2014
+      delta: null
+      threshold: null
+    martins-2015:
+      status: null
+      current: rejected
+      role: sidecar
+      n_points: 4
+      t_min: 358.15
+      t_max: 388.15
+      year: 2015
+      delta: 0.4487
+      threshold: 0.3
+    passos-2014:
+      status: train
+      current: in_review
+      role: sidecar
+      n_points: 1
+      t_min: 298.15
+      t_max: 298.15
+      year: 2014
+      delta: 0.0215
+      threshold: 0.3

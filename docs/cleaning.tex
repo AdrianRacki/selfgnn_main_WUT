@@ -1,0 +1,49 @@
+The raw dataset consists of 135 distinct cations, 46 distinct anions, and 171 distinct solutes, corresponding to 11,483 distinct cation-anion-solute triplets, 299 ILs, and 58,631 measurements of the infinite-dilution activity coefficient, \(\gamma_i^\infty(T)\), where \(T\) denotes temperature, reported in 239 literature sources. A unique cation-anion-solute combination is referred to as a \emph{triplet}, and the set of \(\gamma_i^\infty\) values available for a given triplet at different temperatures is referred to as a \emph{data series}. Inspection of the data revealed that, for some triplets, measurements were inconsistent, mainly because they originated from different literature sources that were systematically shifted with respect to each other, rather than because of isolated outlying points. In addition, the number of measurements varied substantially among triplets, which could lead to undesirable over-representation of well-sampled triplets during model training. Because the distribution of \(\gamma_i^\infty\) is strongly skewed, spanning several orders of magnitude, all data processing and modeling were performed on \(\ln\gamma_i^\infty\).
+
+For each data series, the temperature dependence was described by
+
+\begin{equation}
+\ln\gamma_i^\infty(T)=A+\frac{B}{T},
+\label{eq:temp_dependence}
+\end{equation}
+
+where \(A\) and \(B\) are regression coefficients, \(1/T\) is used as predictor in an ordinary linear regression model. The common three-parameter extension with an additional \(C\ln T\) term was not used, because over the narrow temperature ranges typical of these measurements \(1/T\) and \(\ln T\) are almost perfectly collinear and the third coefficient cannot be reliably determined.
+
+Data cleaning was performed at the level of literature sources: within a given data series, the observations of a source were either retained or rejected as a whole, and no individual measurements were removed. Data series measured at a single temperature (340) cannot be described by Equation~\ref{eq:temp_dependence} and were excluded from fitting. Data series with several temperatures reported by a single source (10,434) were retained. For each of the 709 data series reported by two or more sources, one source was selected as the reference (\emph{leader}), namely the source covering the widest temperature range, followed, in case of ties, by the largest number of distinct temperatures and the most recent publication. Equation~\ref{eq:temp_dependence} was fitted to the leader, and every other source was retained if its mean deviation from the leader curve did not exceed a tolerance. The tolerance scales with the change of \(\ln\gamma_i^\infty\) over the temperature range of the leader and is bounded between 0.10 and 0.30 (approximately 11\% and 35\% in \(\gamma_i^\infty\)), so that strongly temperature-dependent series tolerate larger offsets, while nearly flat series are not judged against a tolerance smaller than the typical experimental reproducibility. Cases that could not be decided automatically, i.e., data series in which no single leader could be selected (30) and sources lying far outside the temperature range of the leader (6), were referred to manual review.
+
+Following the source-level cleaning, each data series was fitted using Equation~\ref{eq:temp_dependence} to all retained observations. Fits with a coefficient of determination \(R^2<0.5\) and a root-mean-square error \(\mathrm{RMSE}>0.025\) were also referred to manual review; the RMSE condition prevents nearly flat series, whose low \(R^2\) results only from the small variance to be explained, from being flagged. For each fitted data series, 10 temperature points were generated uniformly over the range defined by the minimum and maximum retained experimental temperatures, with both endpoints included, so no extrapolation was performed.
+
+In total, 216 data series were inspected manually using charts showing all sources, the leader curve with its tolerance band, and the fitted curve. Of the 36 data series referred during cleaning, 17 were retained (in 9 of them the leader was designated manually) and 19 were rejected. Of the 180 data series flagged by the fit-quality criterion (median \(R^2=0.28\), median \(\mathrm{RMSE}=0.057\)), 104 were retained and 76 were rejected. The rejections concerned almost exclusively single-source data series (74 of 79) showing no clear temperature trend or excessive scatter, whereas multi-source data series were retained in 99 of 101 cases, in 51 of them after removing the inconsistent sources. The final outcome of the cleaning is summarized in Table~\ref{tab:idac_cleaning}. In total, 1,969 measurements (3.4\%) were removed and 95 data series were rejected entirely.
+
+\begin{table}[ht]
+  \centering
+  \caption{Outcome of the data cleaning. A source is counted once per data series in which it reports measurements.}
+  \label{tab:idac_cleaning}
+  \begin{tabular}{llrr}
+    \toprule
+    Status & Reason & Sources & Measurements\\
+    \midrule
+    Retained & single-source data series         & 10,355 & 51,030\\
+             & leader                            &    587 &  2,991\\
+             & consistent with the leader        &    366 &  1,475\\
+             & manual review                     &    182 &    826\\
+    \midrule
+    Not fitted & single temperature              &    340 &    340\\
+    \midrule
+    Rejected & inconsistent with the leader      &    340 &  1,169\\
+             & manual review                     &    211 &    752\\
+             & incomplete record                 &     -- &     48\\
+    \midrule
+    Total    &                                   & 12,381 & 58,631\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The final fitted dataset comprises 11,048 data series, of which 10,675 originate from a single source and 373 combine observations from two to four consistent sources. The fits reproduce the retained experimental data well: for single-source data series the median \(R^2\) is 0.996 and the median RMSE is 0.003, whereas for multi-source data series the median \(R^2\) is 0.82 and the median RMSE is 0.031, reflecting the remaining differences between sources within the accepted tolerance. Further, 219 data series contain only two distinct temperatures and are therefore fitted exactly. Generating 10 data points per series yielded 110,480 data points, 11,048 distinct triplets, 127 cations, 45 anions, 171 solutes, and 288 ILs.
+
+Two datasets were derived from this procedure. The \emph{fitted dataset} is used for model training and for the holdout splits used to evaluate generalization to unseen triplets, ILs, and solutes. The \emph{clean experimental dataset} contains the original measurements that passed the cleaning, i.e., 56,322 retained measurements of the fitted data series and the 340 single-temperature measurements, covering 11,388 triplets; it is used for the general evaluation of the models in Section~\ref{sec:results}. % TODO: adjust the label of the evaluation section
+
+We acknowledge that the applied data-cleaning procedure is not expected to provide a perfect outcome for every individual data series. However, following extensive manual inspection of the resulting dataset, this approach was found to provide the most stable and consistent results across the full set of data series.
+
+Consistent with the data processing, the model target and the loss function are defined in terms of \(\ln\gamma_i^\infty\), and all reported metrics and prediction errors refer to \(\ln\gamma_i^\infty\).
+The distributions of the datasets before and after processing are presented in Figure~\ref{fig:idac_temperature_distributions}. The results show that processing broadens the distribution of infinite-dilution activity coefficient values, while the temperature distributions remain largely similar. Overall, the applied procedure yields a denser dataset with a uniform number of points per data series, while preserving the temperature coverage of the original data.
